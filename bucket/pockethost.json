@@ -1,19 +1,19 @@
 {
-    "version": "5.0.0-alpha.12",
+    "version": "5.0.0-alpha.13",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pockethost/pockethost/releases/download/v5.0.0-alpha.12/pockethost_5.0.0-alpha.12_windows_amd64.zip",
+            "url": "https://github.com/pockethost/pockethost/releases/download/v5.0.0-alpha.13/pockethost_5.0.0-alpha.13_windows_amd64.zip",
             "bin": [
                 "pockethost.exe"
             ],
-            "hash": "eaa31b1f1446df781da17763320b2a3f84aa6df4d96d90cd6cabe31161b941b4"
+            "hash": "bc2e0b382fe6971c748684a600bb6fd0cb5f2a662095e1addcd137707bf91e65"
         },
         "arm64": {
-            "url": "https://github.com/pockethost/pockethost/releases/download/v5.0.0-alpha.12/pockethost_5.0.0-alpha.12_windows_arm64.zip",
+            "url": "https://github.com/pockethost/pockethost/releases/download/v5.0.0-alpha.13/pockethost_5.0.0-alpha.13_windows_arm64.zip",
             "bin": [
                 "pockethost.exe"
             ],
-            "hash": "f3986b2b9d56679baf07986390a9aa2748059d958bf2a1a275c99f4f6c16828d"
+            "hash": "973eae75dc7b418c236d970cec6606f75af2041d01f1f69eeea689bf13a08c09"
         }
     },
     "homepage": "https://pockethost.io",
